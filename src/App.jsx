@@ -1,34 +1,19 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
+import { students } from "./data/students.js";
+import OutStandingStudent from "./components/OutStandingStudent";
+import StudentList from "./components/StudentList";
 
 function App() {
-  const [count, setCount] = useState(0);
+  const outstandingStudent = students.reduce((max, sv) =>
+    sv.score > max.score ? sv : max,
+  );
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <div style={{ padding: 24, fontFamily: "Arial" }}>
+      <h1 className="gradient-text">Thống kê sinh viên</h1>
+      <OutStandingStudent student={outstandingStudent} />
+      <StudentList students={students} />
+    </div>
   );
 }
 

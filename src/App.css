@@ -1,0 +1,8 @@
+.gradient-text {
+  font-size: 32px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #81797b, #181717);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}

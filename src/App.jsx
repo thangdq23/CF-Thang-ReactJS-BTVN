@@ -1,5 +1,5 @@
-import "./App.css";
+import GuessingGame from "./components/GuessingGame";
 
-function App() {}
-
-export default App;
+export default function App() {
+  return <GuessingGame />;
+}

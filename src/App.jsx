@@ -1,5 +1,11 @@
-import "./App.css";
+import DiceRace from "./components/DiceRace";
 
-function App() {}
+function App() {
+  return (
+    <div style={{ padding: 20 }}>
+      <DiceRace />
+    </div>
+  );
+}
 
 export default App;

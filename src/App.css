@@ -6,3 +6,7 @@
   -webkit-text-fill-color: transparent;
   text-align: center;
 } */
+.btn {
+  border-radius: 7px;
+  padding: 10px;
+}
